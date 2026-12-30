@@ -338,8 +338,3 @@ python main.py app
    unsavable, and some loyal customers are annoyed by being discounted at.
 3. **Drift monitoring** — a competitor's price change invalidates this overnight.
 
----
-
-## License
-
-MIT — see [LICENSE](LICENSE).
