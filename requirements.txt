@@ -1,0 +1,30 @@
+# Core
+numpy>=1.24
+pandas>=2.0
+joblib>=1.3
+
+# scikit-learn is pinned to a minor range on purpose. A saved pipeline is a
+# pickle, and a pickle is tied to the library version that wrote it: loading a
+# model built under 1.5 with 1.7 installed fails outright, because the private
+# class `_RemainderColsList` that ColumnTransformer pickled no longer exists.
+# Retrain after any scikit-learn upgrade - models/metrics.json records the
+# exact version each artifact was built with.
+scikit-learn>=1.7,<1.8
+
+# Gradient boosting
+xgboost>=2.0
+lightgbm>=4.0
+
+# Explainability
+shap>=0.44
+
+# Plots
+matplotlib>=3.7
+seaborn>=0.13
+
+# App
+streamlit>=1.30
+
+# Notebook + tests
+jupyter>=1.0
+pytest>=7.4

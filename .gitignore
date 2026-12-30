@@ -1,0 +1,22 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+# Virtual environments - any naming convention. These must never be committed:
+# they are hundreds of MB, machine-specific, and fully reproducible from
+# requirements.txt.
+.venv/
+venv/
+env/
+*venv/
+*_env/
+ENV/
+.DS_Store
+.vscode/
+.idea/
+
+# Reproducible from raw/ via src.data.clean()
+data/processed/
+
+# Streamlit
+.streamlit/secrets.toml

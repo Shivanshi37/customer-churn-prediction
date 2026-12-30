@@ -1,0 +1,494 @@
+{
+  "sklearn_version": "1.7.2",
+  "python_version": "3.10.12",
+  "model": "logreg",
+  "label": "Logistic Regression",
+  "tuned": true,
+  "best_params": {
+    "model__penalty": "l2",
+    "model__C": 0.12742749857031335
+  },
+  "threshold": 0.18236180904522614,
+  "threshold_objective": "value",
+  "n_train": 5634,
+  "n_test": 1409,
+  "churn_rate": 0.2653698707936959,
+  "cross_validation": [
+    {
+      "model": "logreg",
+      "label": "Logistic Regression",
+      "cv_pr_auc": 0.6575166136224826,
+      "cv_pr_auc_std": 0.018801716375897393
+    },
+    {
+      "model": "lgbm",
+      "label": "LightGBM",
+      "cv_pr_auc": 0.636738840796496,
+      "cv_pr_auc_std": 0.024111638732198203
+    },
+    {
+      "model": "rf",
+      "label": "Random Forest",
+      "cv_pr_auc": 0.6214776986449286,
+      "cv_pr_auc_std": 0.025791605766731833
+    },
+    {
+      "model": "xgb",
+      "label": "XGBoost",
+      "cv_pr_auc": 0.6140574168484514,
+      "cv_pr_auc_std": 0.009827744950184472
+    },
+    {
+      "model": "dummy",
+      "label": "Baseline (always predict 'no churn')",
+      "cv_pr_auc": 0.2653532460941748,
+      "cv_pr_auc_std": 9.424729039040346e-05
+    }
+  ],
+  "test_default_threshold": {
+    "threshold": 0.5,
+    "accuracy": 0.7395315826827538,
+    "precision": 0.5060240963855421,
+    "recall": 0.786096256684492,
+    "f1": 0.6157068062827226,
+    "roc_auc": 0.8414218915497688,
+    "pr_auc": 0.6343132231950838,
+    "brier": 0.16837541212496407,
+    "tn": 748,
+    "fp": 287,
+    "fn": 80,
+    "tp": 294,
+    "customers_contacted": 581,
+    "customers_saved": 102.89999999999999,
+    "campaign_cost": 29050.0,
+    "net_value": 125300.0,
+    "value_per_customer": 88.92831795599716
+  },
+  "test_tuned_threshold": {
+    "threshold": 0.18236180904522614,
+    "accuracy": 0.5684882895670689,
+    "precision": 0.3778705636743215,
+    "recall": 0.9679144385026738,
+    "f1": 0.5435435435435435,
+    "roc_auc": 0.8414218915497688,
+    "pr_auc": 0.6343132231950838,
+    "brier": 0.16837541212496407,
+    "tn": 439,
+    "fp": 596,
+    "fn": 12,
+    "tp": 362,
+    "customers_contacted": 958,
+    "customers_saved": 126.69999999999999,
+    "campaign_cost": 47900.0,
+    "net_value": 142150.0,
+    "value_per_customer": 100.88715400993613
+  },
+  "campaign_uplift": 16850.0,
+  "cost_model": {
+    "customer_lifetime_value": 1500.0,
+    "retention_offer_cost": 50.0,
+    "retention_success_rate": 0.35
+  },
+  "threshold_sweep": [
+    {
+      "threshold": 0.01,
+      "precision": 0.267,
+      "recall": 1.0,
+      "f1": 0.4214,
+      "net_value": 126300.0,
+      "customers_contacted": 1401
+    },
+    {
+      "threshold": 0.03,
+      "precision": 0.2903,
+      "recall": 0.9973,
+      "f1": 0.4497,
+      "net_value": 131575.0,
+      "customers_contacted": 1285
+    },
+    {
+      "threshold": 0.05,
+      "precision": 0.3047,
+      "recall": 0.9947,
+      "f1": 0.4665,
+      "net_value": 134250.0,
+      "customers_contacted": 1221
+    },
+    {
+      "threshold": 0.07,
+      "precision": 0.3174,
+      "recall": 0.9947,
+      "f1": 0.4812,
+      "net_value": 136700.0,
+      "customers_contacted": 1172
+    },
+    {
+      "threshold": 0.09,
+      "precision": 0.3292,
+      "recall": 0.992,
+      "f1": 0.4943,
+      "net_value": 138425.0,
+      "customers_contacted": 1127
+    },
+    {
+      "threshold": 0.11,
+      "precision": 0.3435,
+      "recall": 0.9893,
+      "f1": 0.51,
+      "net_value": 140400.0,
+      "customers_contacted": 1077
+    },
+    {
+      "threshold": 0.13,
+      "precision": 0.3549,
+      "recall": 0.984,
+      "f1": 0.5216,
+      "net_value": 141350.0,
+      "customers_contacted": 1037
+    },
+    {
+      "threshold": 0.15,
+      "precision": 0.3649,
+      "recall": 0.9786,
+      "f1": 0.5316,
+      "net_value": 142000.0,
+      "customers_contacted": 1003
+    },
+    {
+      "threshold": 0.17,
+      "precision": 0.3726,
+      "recall": 0.9733,
+      "f1": 0.5389,
+      "net_value": 142250.0,
+      "customers_contacted": 977
+    },
+    {
+      "threshold": 0.19,
+      "precision": 0.3827,
+      "recall": 0.9679,
+      "f1": 0.5485,
+      "net_value": 142750.0,
+      "customers_contacted": 946
+    },
+    {
+      "threshold": 0.21,
+      "precision": 0.3917,
+      "recall": 0.9626,
+      "f1": 0.5568,
+      "net_value": 143050.0,
+      "customers_contacted": 919
+    },
+    {
+      "threshold": 0.23,
+      "precision": 0.3993,
+      "recall": 0.9545,
+      "f1": 0.5631,
+      "net_value": 142725.0,
+      "customers_contacted": 894
+    },
+    {
+      "threshold": 0.25,
+      "precision": 0.406,
+      "recall": 0.9412,
+      "f1": 0.5673,
+      "net_value": 141450.0,
+      "customers_contacted": 867
+    },
+    {
+      "threshold": 0.27,
+      "precision": 0.4155,
+      "recall": 0.9332,
+      "f1": 0.575,
+      "net_value": 141225.0,
+      "customers_contacted": 840
+    },
+    {
+      "threshold": 0.29,
+      "precision": 0.4239,
+      "recall": 0.9305,
+      "f1": 0.5824,
+      "net_value": 141650.0,
+      "customers_contacted": 821
+    },
+    {
+      "threshold": 0.31,
+      "precision": 0.4336,
+      "recall": 0.9251,
+      "f1": 0.5904,
+      "net_value": 141750.0,
+      "customers_contacted": 798
+    },
+    {
+      "threshold": 0.33,
+      "precision": 0.4402,
+      "recall": 0.9144,
+      "f1": 0.5943,
+      "net_value": 140700.0,
+      "customers_contacted": 777
+    },
+    {
+      "threshold": 0.35,
+      "precision": 0.4442,
+      "recall": 0.9037,
+      "f1": 0.5956,
+      "net_value": 139400.0,
+      "customers_contacted": 761
+    },
+    {
+      "threshold": 0.37,
+      "precision": 0.4503,
+      "recall": 0.8957,
+      "f1": 0.5993,
+      "net_value": 138675.0,
+      "customers_contacted": 744
+    },
+    {
+      "threshold": 0.39,
+      "precision": 0.4622,
+      "recall": 0.8663,
+      "f1": 0.6028,
+      "net_value": 135050.0,
+      "customers_contacted": 701
+    },
+    {
+      "threshold": 0.41,
+      "precision": 0.4702,
+      "recall": 0.8636,
+      "f1": 0.6089,
+      "net_value": 135225.0,
+      "customers_contacted": 687
+    },
+    {
+      "threshold": 0.43,
+      "precision": 0.4753,
+      "recall": 0.8476,
+      "f1": 0.609,
+      "net_value": 133075.0,
+      "customers_contacted": 667
+    },
+    {
+      "threshold": 0.45,
+      "precision": 0.4815,
+      "recall": 0.8369,
+      "f1": 0.6113,
+      "net_value": 131825.0,
+      "customers_contacted": 650
+    },
+    {
+      "threshold": 0.47,
+      "precision": 0.4927,
+      "recall": 0.8128,
+      "f1": 0.6135,
+      "net_value": 128750.0,
+      "customers_contacted": 617
+    },
+    {
+      "threshold": 0.49,
+      "precision": 0.5051,
+      "recall": 0.7968,
+      "f1": 0.6183,
+      "net_value": 126950.0,
+      "customers_contacted": 590
+    },
+    {
+      "threshold": 0.51,
+      "precision": 0.514,
+      "recall": 0.7834,
+      "f1": 0.6208,
+      "net_value": 125325.0,
+      "customers_contacted": 570
+    },
+    {
+      "threshold": 0.53,
+      "precision": 0.5238,
+      "recall": 0.7647,
+      "f1": 0.6217,
+      "net_value": 122850.0,
+      "customers_contacted": 546
+    },
+    {
+      "threshold": 0.55,
+      "precision": 0.5271,
+      "recall": 0.754,
+      "f1": 0.6205,
+      "net_value": 121300.0,
+      "customers_contacted": 535
+    },
+    {
+      "threshold": 0.57,
+      "precision": 0.5383,
+      "recall": 0.7326,
+      "f1": 0.6206,
+      "net_value": 118400.0,
+      "customers_contacted": 509
+    },
+    {
+      "threshold": 0.59,
+      "precision": 0.5418,
+      "recall": 0.7112,
+      "f1": 0.615,
+      "net_value": 115100.0,
+      "customers_contacted": 491
+    },
+    {
+      "threshold": 0.61,
+      "precision": 0.5483,
+      "recall": 0.6979,
+      "f1": 0.6141,
+      "net_value": 113225.0,
+      "customers_contacted": 476
+    },
+    {
+      "threshold": 0.63,
+      "precision": 0.5592,
+      "recall": 0.6818,
+      "f1": 0.6145,
+      "net_value": 111075.0,
+      "customers_contacted": 456
+    },
+    {
+      "threshold": 0.65,
+      "precision": 0.5714,
+      "recall": 0.6631,
+      "f1": 0.6139,
+      "net_value": 108500.0,
+      "customers_contacted": 434
+    },
+    {
+      "threshold": 0.67,
+      "precision": 0.5802,
+      "recall": 0.6283,
+      "f1": 0.6033,
+      "net_value": 103125.0,
+      "customers_contacted": 405
+    },
+    {
+      "threshold": 0.69,
+      "precision": 0.6,
+      "recall": 0.6096,
+      "f1": 0.6048,
+      "net_value": 100700.0,
+      "customers_contacted": 380
+    },
+    {
+      "threshold": 0.71,
+      "precision": 0.6348,
+      "recall": 0.5856,
+      "f1": 0.6092,
+      "net_value": 97725.0,
+      "customers_contacted": 345
+    },
+    {
+      "threshold": 0.73,
+      "precision": 0.6582,
+      "recall": 0.5561,
+      "f1": 0.6029,
+      "net_value": 93400.0,
+      "customers_contacted": 316
+    },
+    {
+      "threshold": 0.75,
+      "precision": 0.6606,
+      "recall": 0.4893,
+      "f1": 0.5622,
+      "net_value": 82225.0,
+      "customers_contacted": 277
+    },
+    {
+      "threshold": 0.77,
+      "precision": 0.688,
+      "recall": 0.4599,
+      "f1": 0.5513,
+      "net_value": 77800.0,
+      "customers_contacted": 250
+    },
+    {
+      "threshold": 0.79,
+      "precision": 0.6858,
+      "recall": 0.4144,
+      "f1": 0.5167,
+      "net_value": 70075.0,
+      "customers_contacted": 226
+    },
+    {
+      "threshold": 0.81,
+      "precision": 0.734,
+      "recall": 0.369,
+      "f1": 0.4911,
+      "net_value": 63050.0,
+      "customers_contacted": 188
+    },
+    {
+      "threshold": 0.83,
+      "precision": 0.7682,
+      "recall": 0.3102,
+      "f1": 0.4419,
+      "net_value": 53350.0,
+      "customers_contacted": 151
+    },
+    {
+      "threshold": 0.85,
+      "precision": 0.7373,
+      "recall": 0.2326,
+      "f1": 0.3537,
+      "net_value": 39775.0,
+      "customers_contacted": 118
+    },
+    {
+      "threshold": 0.87,
+      "precision": 0.7463,
+      "recall": 0.1337,
+      "f1": 0.2268,
+      "net_value": 22900.0,
+      "customers_contacted": 67
+    },
+    {
+      "threshold": 0.89,
+      "precision": 0.75,
+      "recall": 0.0642,
+      "f1": 0.1182,
+      "net_value": 11000.0,
+      "customers_contacted": 32
+    },
+    {
+      "threshold": 0.91,
+      "precision": 0.7143,
+      "recall": 0.0267,
+      "f1": 0.0515,
+      "net_value": 4550.0,
+      "customers_contacted": 14
+    },
+    {
+      "threshold": 0.93,
+      "precision": 1.0,
+      "recall": 0.0027,
+      "f1": 0.0053,
+      "net_value": 475.0,
+      "customers_contacted": 1
+    },
+    {
+      "threshold": 0.95,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "net_value": 0.0,
+      "customers_contacted": 0
+    },
+    {
+      "threshold": 0.97,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "net_value": 0.0,
+      "customers_contacted": 0
+    },
+    {
+      "threshold": 0.99,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "net_value": 0.0,
+      "customers_contacted": 0
+    }
+  ]
+}
